@@ -37,6 +37,10 @@ def scan_ports(host:str, port:int):
     finally:
         s.close()
 
+
+
+# ==== MAIN ===================================================
+
 def main():
 
     start_time = time.perf_counter()
